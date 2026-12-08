@@ -18,7 +18,7 @@ description: AntiGravity 開工/收工/新專案初始化流程。說「開工�
 3. 只在規則改變時更新 ANTIGRAVITY.md
 4. 檢查 git status + diff
 5. 只 stage 本次相關檔案（不用 `git add .`）
-6. 確認後 commit + push
+6. 自動 commit + push 至 GitHub（依使用者指示固化為標準流程）
 7. 回報同步結果
 
 ## 新專案初始化
